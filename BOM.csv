@@ -1,5 +1,11 @@
 Component,Quantity,Unit Price (CAD),Total Price (CAD),Product Link
-Case Body,1,Around $3.5,N/A,Printer at home
-Case Lid,1,Around $3.5,N/A,Printer at home
-Key switches,,$9.10,$9.10,amazon.ca
-,,,Total: $9.10,
+Case Body (PLA),1,$3.50,$3.50,Printed at home
+Case Lid (PLA),1,$3.50,$3.50,Printed at home
+0.96in 128x64 I2C OLED display (SSD1306),1,$7.00,$7.00,https://www.amazon.ca/s?k=0.96+inch+ssd1306+i2c+oled
+Mechanical key switches (12 used),1,$9.10,$9.10,https://www.amazon.ca/s?k=mechanical+keyboard+switches
+Keycaps (set of 12),1,$9.00,$9.00,https://www.amazon.ca/s?k=mx+keycaps
+M3 heat-set inserts (pack of 50 - 4 used),1,$10.00,$10.00,https://www.amazon.ca/s?k=m3+heat+set+inserts
+M3 x 8mm socket head screws (pack of 50 - 4 used),1,$8.00,$8.00,https://www.amazon.ca/s?k=m3+x+8mm+socket+head+screws
+Self-adhesive rubber feet (pack of 24 - 4 used),1,$6.00,$6.00,https://www.amazon.ca/s?k=self+adhesive+rubber+feet
+USB-C cable,1,$8.00,$8.00,https://www.amazon.ca/s?k=usb-c+cable
+,,,Total: $64.10,
